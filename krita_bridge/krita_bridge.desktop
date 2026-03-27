@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=krita_bridge
+X-Krita-Manual=Manual.html
+Name=Krita Bridge
+Comment=双方向HTTP/WebSocket ブリッジ（外部ツール連携用）
